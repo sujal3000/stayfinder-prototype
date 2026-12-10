@@ -1,0 +1,18 @@
+:root { --navy: #142B49; --orange: #F59E0B; --bg: #F5F7FA; }
+body { background: var(--bg); font-family: "Segoe UI", Roboto, Arial, sans-serif; color: #333F50; }
+.sf-navbar { background: var(--navy); }
+.sf-brand { color: #fff !important; font-weight: 800; }
+.sf-brand span { color: var(--orange); }
+.hero { background: var(--navy); color: #fff; padding: 3rem 0; }
+.hero h1 { font-size: 2rem; font-weight: 800; }
+.search-box { background: #fff; padding: 1rem; border-radius: 14px; margin-top: 1.5rem; }
+.btn-sf-accent { background: var(--orange); color: var(--navy); font-weight: 700; border: none; }
+.btn-sf-accent:hover { background: #d97706; color: #fff; }
+.demo-banner { background: #fff7ed; border-left: 5px solid var(--orange); padding: .6rem 1rem; border-radius: 8px; font-size: .9rem; }
+.card-prop { background: #fff; border-radius: 14px; box-shadow: 0 6px 18px rgba(20,43,73,.1); overflow: hidden; height: 100%; display: flex; flex-direction: column; }
+.card-prop img { width: 100%; height: 170px; object-fit: cover; background: #dfe6ef; }
+.card-prop .body { padding: 1rem; flex: 1; }
+.card-prop .price { color: var(--navy); font-weight: 800; }
+.card-prop .actions { padding: 0 1rem 1rem; display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.btn-wa { background: #25D366; color: #fff; border: none; }
+.btn-wa:hover { background: #1ebe5a; color: #fff; }
